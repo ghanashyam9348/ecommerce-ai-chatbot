@@ -1,4 +1,4 @@
-# �️ E-Commerce Chatbot
+# E-Commerce Chatbot
 
 An intelligent AI-powered chatbot for e-commerce platforms that uses semantic routing, RAG (Retrieval-Augmented Generation), and natural language to SQL conversion to provide accurate and contextual responses to customer queries.
 
